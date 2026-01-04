@@ -1,0 +1,35 @@
+# Instrucciones para ejecutar el Dashboard de Evaluación Docente
+
+¡Felicitaciones! Tu aplicación está lista. Tienes dos formas principales de usarla y compartirla:
+
+## Opción 1: Publicar en Internet (Más fácil para compartir)
+Esta opción es ideal para que tus colegas la prueben desde sus propios computadores sin instalar nada.
+
+1. Busca la carpeta `dist` que se ha creado dentro de este proyecto.
+   - Ruta completa: `C:\Users\chopp\Antigravity\teaching-evaluation-dashboard\dist`
+2. Esta carpeta contiene la "versión lista" de tu aplicación (archivos HTML, CSS y JS optimizados).
+3. Puedes subir el contenido de esta carpeta `dist` a cualquier servicio de alojamiento estático gratuito.
+   - **Recomendación**: Usa **Netlify Drop** (busca "Netlify Drop" en Google). Arrastra la carpeta `dist` ahí y te dará un link web real que puedes enviar a tus colegas inmediatamente.
+
+## Opción 2: Ejecutar Localmente (En tu computador)
+Si quieres mostrarla desde tu computador:
+
+1. Asegúrate de tener **Node.js** instalado (ya lo tienes si hemos estado trabajando aquí).
+2. Abre una terminal en esta carpeta.
+3. Ejecuta el comando:
+   ```bash
+   npm run preview
+   ```
+4. Esto abrirá un servidor local (usualmente `http://localhost:4173`).
+
+## Opción 3: Compartir código fuente
+Si tus colegas son programadores o saben usar terminales:
+1. Comprime toda la carpeta del proyecto (excepto `node_modules`).
+2. Ellos deben descomprimirla, abrir la terminal y ejecutar:
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+---
+**Nota**: No abras el archivo `index.html` directamente con doble clic, ya que los navegadores modernos bloquean ciertas funciones de seguridad necesarias para que la app funcione. Debes usar una de las opciones anteriores.
